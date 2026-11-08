@@ -1,1 +1,5 @@
-C.pdf
+bin/
+a.out
+*.o
+*.i
+*.s
